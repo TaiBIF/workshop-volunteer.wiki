@@ -1,4 +1,4 @@
-# TaiBIFer 志工培訓制度
+
 ![](https://i.imgur.com/4hD2PEa.png)
 
 *Syrmaticus mikado* (Ogilvie-Grant, 1906) observed in Taiwan by 王朝威 (CC-BY 4.0)
