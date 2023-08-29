@@ -1,5 +1,4 @@
-
-![推廣大使證書-範例](img width="200" alt="image" src="https://github.com/TaiBIF/workshop-volunteer/assets/43326589/f26e9eae-899e-4312-a0d4-41e1e75b6c39")
+<img width="200" alt="image" src="https://github.com/TaiBIF/workshop-volunteer/assets/43326589/f26e9eae-899e-4312-a0d4-41e1e75b6c39">
 
 ![資料清理協作者證書-範例](img width="400" alt="image" src="https://github.com/TaiBIF/workshop-volunteer/assets/43326589/3c940481-d029-4acc-87db-c04ff5dc9623")
 
